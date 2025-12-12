@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Marketplace - Discover & Integrate APIs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-slate-900/80 border-b border-purple-500/20">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg transform rotate-3d"></div>
+                    <span class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">APIHub</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="px-6 py-2 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg hover:scale-105 transition-transform font-semibold">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Effect -->
+    <section class="min-h-screen flex items-center justify-center relative pt-20">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-5xl mx-auto">
+                <div class="mb-8 inline-block">
+                    <h1 class="text-7xl md:text-9xl font-bold font-space-grotesk mb-4 hero-text-3d">
+                        <span class="block">Discover</span>
+                        <span class="block bg-gradient-to-r from-purple-400 via-pink-400 to-cyan-400 bg-clip-text text-transparent">APIs</span>
+                    </h1>
+                </div>
+                <p class="text-xl md:text-2xl text-gray-300 mb-12 leading-relaxed">
+                    Connect to thousands of powerful APIs. Build faster. Scale effortlessly.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button class="px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl text-lg font-semibold hover:shadow-2xl hover:shadow-pink-500/50 transform hover:scale-105 transition-all duration-300 button-3d">
+                        Explore Marketplace
+                    </button>
+                    <button class="px-8 py-4 bg-white/10 backdrop-blur-lg rounded-xl text-lg font-semibold border border-white/20 hover:bg-white/20 transition-all duration-300">
+                        Watch Demo
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3D Card Grid -->
+            <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="text-4xl mb-4">🚀</div>
+                            <h3 class="text-2xl font-bold mb-2">Fast Integration</h3>
+                            <p class="text-gray-400">Get up and running in minutes</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="text-4xl mb-4">🔒</div>
+                            <h3 class="text-2xl font-bold mb-2">Secure & Reliable</h3>
+                            <p class="text-gray-400">Enterprise-grade security</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-3d">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="text-4xl mb-4">📊</div>
+                            <h3 class="text-2xl font-bold mb-2">Analytics Dashboard</h3>
+                            <p class="text-gray-400">Track usage and performance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-24 relative">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 font-space-grotesk">Why Choose Us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="text-xl font-bold mb-2">Lightning Fast</h3>
+                    <p class="text-gray-400">Ultra-low latency API responses</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 class="text-xl font-bold mb-2">Global CDN</h3>
+                    <p class="text-gray-400">Worldwide content delivery</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3 class="text-xl font-bold mb-2">Premium APIs</h3>
+                    <p class="text-gray-400">Curated high-quality services</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3 class="text-xl font-bold mb-2">Easy Docs</h3>
+                    <p class="text-gray-400">Comprehensive documentation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 relative">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center cta-section">
+                <h2 class="text-5xl font-bold mb-6 font-space-grotesk">Ready to Get Started?</h2>
+                <p class="text-xl text-gray-300 mb-8">Join thousands of developers building amazing products</p>
+                <a href="marketplace.html" class="inline-block px-10 py-5 bg-gradient-to-r from-purple-500 to-pink-500 rounded-xl text-lg font-semibold hover:shadow-2xl hover:shadow-pink-500/50 transform hover:scale-105 transition-all duration-300">
+                    Browse Marketplace
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-purple-500/20 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg"></div>
+                        <span class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">APIHub</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Connect to thousands of powerful APIs. Build faster. Scale effortlessly. Join the future of API integration.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📘</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">🐦</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">💼</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📷</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="marketplace.html" class="hover:text-white transition-colors">Marketplace</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Account</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="login.html" class="hover:text-white transition-colors">Login</a></li>
+                        <li><a href="register.html" class="hover:text-white transition-colors">Sign Up</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">My Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Settings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-purple-500/20 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2024 APIHub. All rights reserved.</p>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Contact Us</a>
+                        <a href="#" class="hover:text-white transition-colors">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

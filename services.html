@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - APIHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-amber-900 via-orange-900 to-red-900 text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-slate-900/80 border-b border-amber-500/20">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-lg transform rotate-3d"></div>
+                    <a href="index.html" class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-amber-400 to-orange-400 bg-clip-text text-transparent">APIHub</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    <a href="services.html" class="nav-link text-amber-400">Services</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="px-6 py-2 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg hover:scale-105 transition-transform font-semibold">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="services-bg-pattern"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-6xl md:text-8xl font-bold font-space-grotesk mb-6 services-title">
+                    <span class="block">Our</span>
+                    <span class="block bg-gradient-to-r from-amber-400 via-orange-400 to-red-400 bg-clip-text text-transparent">Services</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+                    Comprehensive API solutions and services to power your applications
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button class="px-6 py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-xl font-semibold hover:shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all">
+                        Explore Services
+                    </button>
+                    <button class="px-6 py-3 bg-white/10 backdrop-blur-lg rounded-xl font-semibold border border-white/20 hover:bg-white/20 transition-all">
+                        Contact Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories -->
+    <section class="py-8 sticky top-20 z-40 backdrop-blur-xl bg-slate-900/80 border-b border-amber-500/20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap gap-4 justify-center">
+                <button class="service-filter-btn active">All Services</button>
+                <button class="service-filter-btn">API Integration</button>
+                <button class="service-filter-btn">Analytics</button>
+                <button class="service-filter-btn">Security</button>
+                <button class="service-filter-btn">Support</button>
+                <button class="service-filter-btn">Consulting</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card-3d">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <div class="service-icon">🔌</div>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">API Integration</h3>
+                            <p class="text-gray-400 mb-6">
+                                Seamless integration of APIs into your existing infrastructure with expert support.
+                            </p>
+                            <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Custom Integration</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>24/7 Support</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Documentation</span>
+                                </li>
+                            </ul>
+                            <a href="services-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-amber-500/50 transition-all">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card-3d">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <div class="service-icon">📊</div>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">Analytics & Monitoring</h3>
+                            <p class="text-gray-400 mb-6">
+                                Real-time analytics and monitoring solutions for your API usage and performance.
+                            </p>
+                            <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Real-time Dashboards</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Custom Reports</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Alert System</span>
+                                </li>
+                            </ul>
+                            <a href="services-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-amber-500/50 transition-all">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card-3d">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <div class="service-icon">🔒</div>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">Security & Compliance</h3>
+                            <p class="text-gray-400 mb-6">
+                                Enterprise-grade security solutions to protect your API infrastructure.
+                            </p>
+                            <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>SSL/TLS Encryption</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>GDPR Compliant</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Security Audits</span>
+                                </li>
+                            </ul>
+                            <a href="services-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-amber-500/50 transition-all">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card-3d">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <div class="service-icon">💬</div>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">24/7 Support</h3>
+                            <p class="text-gray-400 mb-6">
+                                Round-the-clock technical support from our expert team of API specialists.
+                            </p>
+                            <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Live Chat</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Email Support</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Priority Response</span>
+                                </li>
+                            </ul>
+                            <a href="services-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-amber-500/50 transition-all">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card-3d">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <div class="service-icon">🚀</div>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">Performance Optimization</h3>
+                            <p class="text-gray-400 mb-6">
+                                Optimize your API performance with our advanced caching and CDN solutions.
+                            </p>
+                            <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>CDN Integration</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Caching Strategy</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Load Balancing</span>
+                                </li>
+                            </ul>
+                            <a href="services-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-amber-500/50 transition-all">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card-3d">
+                    <div class="service-card-inner">
+                        <div class="service-card-front">
+                            <div class="service-icon-wrapper">
+                                <div class="service-icon">🎓</div>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-3">Consulting & Training</h3>
+                            <p class="text-gray-400 mb-6">
+                                Expert consulting and training services to help your team master API integration.
+                            </p>
+                            <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Custom Workshops</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Best Practices</span>
+                                </li>
+                                <li class="flex items-center space-x-2">
+                                    <span class="text-amber-400">✓</span>
+                                    <span>Architecture Review</span>
+                                </li>
+                            </ul>
+                            <a href="services-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-amber-500 to-orange-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-amber-500/50 transition-all">
+                                Learn More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 relative">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center services-cta-section">
+                <h2 class="text-5xl font-bold mb-6 font-space-grotesk">Ready to Get Started?</h2>
+                <p class="text-xl text-gray-300 mb-8">Let our experts help you choose the right services for your needs</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="px-10 py-5 bg-gradient-to-r from-amber-500 to-orange-500 rounded-xl text-lg font-semibold hover:shadow-2xl hover:shadow-amber-500/50 transform hover:scale-105 transition-all">
+                        Contact Sales Team
+                    </button>
+                    <button class="px-10 py-5 bg-white/10 backdrop-blur-lg rounded-xl text-lg font-semibold border border-white/20 hover:bg-white/20 transition-all">
+                        Schedule a Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-amber-500/20 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-amber-500 to-orange-500 rounded-lg"></div>
+                        <span class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-amber-400 to-orange-400 bg-clip-text text-transparent">APIHub</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Comprehensive API solutions and services to power your applications. Expert support and consulting available.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📘</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">🐦</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">💼</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📷</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="marketplace.html" class="hover:text-white transition-colors">Marketplace</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Account</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="login.html" class="hover:text-white transition-colors">Login</a></li>
+                        <li><a href="register.html" class="hover:text-white transition-colors">Sign Up</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">My Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Settings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-amber-500/20 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2024 APIHub. All rights reserved.</p>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Contact Us</a>
+                        <a href="#" class="hover:text-white transition-colors">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

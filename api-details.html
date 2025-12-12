@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Details - Stripe Payment API</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-slate-900/80 border-b border-blue-500/20">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg transform rotate-3d"></div>
+                    <a href="index.html" class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">APIHub</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="px-6 py-2 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg hover:scale-105 transition-transform font-semibold">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="details-bg-animation"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex items-center space-x-4 mb-6">
+                    <a href="marketplace.html" class="text-gray-400 hover:text-white transition-colors">← Back to Marketplace</a>
+                </div>
+                <div class="details-hero-card">
+                    <div class="flex items-start justify-between mb-8">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-20 h-20 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center text-4xl transform hover:rotate-12 transition-transform">
+                                💳
+                            </div>
+                            <div>
+                                <h1 class="text-5xl font-bold font-space-grotesk mb-2">Stripe Payment API</h1>
+                                <p class="text-gray-400 text-lg">By Stripe Inc.</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="flex items-center space-x-1 mb-2">
+                                <span class="text-yellow-400 text-2xl">★</span>
+                                <span class="text-xl font-bold">4.9</span>
+                                <span class="text-gray-400">(1,234 reviews)</span>
+                            </div>
+                            <span class="px-4 py-2 bg-green-500/20 text-green-400 rounded-full text-sm font-semibold">Active</span>
+                        </div>
+                    </div>
+                    <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                        Secure payment processing API for your applications. Accept payments, manage subscriptions, and handle invoices with ease.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="px-8 py-4 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-xl font-semibold hover:shadow-2xl hover:shadow-blue-500/50 transform hover:scale-105 transition-all">
+                            Get API Key
+                        </button>
+                        <button class="px-8 py-4 bg-white/10 backdrop-blur-lg rounded-xl font-semibold border border-white/20 hover:bg-white/20 transition-all">
+                            View Documentation
+                        </button>
+                        <button class="px-8 py-4 bg-white/10 backdrop-blur-lg rounded-xl font-semibold border border-white/20 hover:bg-white/20 transition-all">
+                            Test Endpoint
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main Content -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Overview -->
+                    <div class="details-section-card">
+                        <h2 class="text-3xl font-bold mb-6 font-space-grotesk">Overview</h2>
+                        <p class="text-gray-300 leading-relaxed mb-4">
+                            The Stripe Payment API provides a comprehensive solution for processing payments online. 
+                            Whether you're building an e-commerce platform, SaaS application, or marketplace, 
+                            Stripe offers the tools you need to accept payments securely.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed">
+                            With support for over 135 currencies and multiple payment methods including credit cards, 
+                            digital wallets, and bank transfers, Stripe makes it easy to accept payments from customers worldwide.
+                        </p>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="details-section-card">
+                        <h2 class="text-3xl font-bold mb-6 font-space-grotesk">Key Features</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="feature-item">
+                                <div class="text-2xl mb-2">🔒</div>
+                                <h3 class="font-semibold mb-1">Secure Payments</h3>
+                                <p class="text-gray-400 text-sm">PCI DSS Level 1 compliant</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="text-2xl mb-2">🌍</div>
+                                <h3 class="font-semibold mb-1">Global Support</h3>
+                                <p class="text-gray-400 text-sm">135+ currencies supported</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="text-2xl mb-2">📊</div>
+                                <h3 class="font-semibold mb-1">Real-time Analytics</h3>
+                                <p class="text-gray-400 text-sm">Track payments and revenue</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="text-2xl mb-2">⚡</div>
+                                <h3 class="font-semibold mb-1">Fast Integration</h3>
+                                <p class="text-gray-400 text-sm">Get started in minutes</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Code Example -->
+                    <div class="details-section-card">
+                        <h2 class="text-3xl font-bold mb-6 font-space-grotesk">Quick Start</h2>
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span>JavaScript</span>
+                                <button class="copy-btn">Copy</button>
+                            </div>
+                            <pre class="code-content"><code>// Install Stripe SDK
+npm install stripe
+
+// Initialize Stripe
+const stripe = require('stripe')('sk_test_...');
+
+// Create a payment intent
+const paymentIntent = await stripe.paymentIntents.create({
+  amount: 2000,
+  currency: 'usd',
+  payment_method_types: ['card'],
+});
+
+console.log(paymentIntent);</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-6">
+                    <!-- Pricing -->
+                    <div class="details-sidebar-card">
+                        <h3 class="text-xl font-bold mb-4">Pricing</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between">
+                                <span class="text-gray-400">Per Transaction</span>
+                                <span class="font-semibold">2.9% + $0.30</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-400">Monthly Fee</span>
+                                <span class="font-semibold">Free</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-400">Setup Fee</span>
+                                <span class="font-semibold">Free</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="details-sidebar-card">
+                        <h3 class="text-xl font-bold mb-4">Statistics</h3>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-gray-400">Uptime</span>
+                                    <span class="font-semibold">99.99%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 99.99%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-gray-400">Response Time</span>
+                                    <span class="font-semibold">120ms</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="text-gray-400">Success Rate</span>
+                                    <span class="font-semibold">98.5%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 98.5%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="details-sidebar-card">
+                        <h3 class="text-xl font-bold mb-4">Categories</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-sm">Payment</span>
+                            <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-sm">Finance</span>
+                            <span class="px-3 py-1 bg-cyan-500/20 text-cyan-400 rounded-full text-sm">E-commerce</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-blue-500/20 mt-16 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg"></div>
+                        <span class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">APIHub</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Explore detailed API documentation, test endpoints, and integrate seamlessly with our comprehensive API details.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📘</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">🐦</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">💼</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📷</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="marketplace.html" class="hover:text-white transition-colors">Marketplace</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Account</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="login.html" class="hover:text-white transition-colors">Login</a></li>
+                        <li><a href="register.html" class="hover:text-white transition-colors">Sign Up</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">My Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Settings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-blue-500/20 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2024 APIHub. All rights reserved.</p>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Contact Us</a>
+                        <a href="#" class="hover:text-white transition-colors">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

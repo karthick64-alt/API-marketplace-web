@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Details - API Integration - APIHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-slate-900 via-yellow-900 to-amber-900 text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-slate-900/80 border-b border-yellow-500/20">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-lg transform rotate-3d"></div>
+                    <a href="index.html" class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-yellow-400 to-amber-400 bg-clip-text text-transparent">APIHub</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    <a href="services.html" class="nav-link text-yellow-400">Services</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="px-6 py-2 bg-gradient-to-r from-yellow-500 to-amber-500 rounded-lg hover:scale-105 transition-transform font-semibold">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="service-details-bg-animation"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="flex items-center space-x-4 mb-6">
+                    <a href="services.html" class="text-gray-400 hover:text-white transition-colors">← Back to Services</a>
+                </div>
+                <div class="service-details-hero-card">
+                    <div class="flex items-start justify-between mb-8 flex-wrap gap-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-24 h-24 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-3xl flex items-center justify-center text-5xl transform hover:rotate-12 transition-transform">
+                                🔌
+                            </div>
+                            <div>
+                                <h1 class="text-5xl font-bold font-space-grotesk mb-2">API Integration Service</h1>
+                                <p class="text-gray-400 text-lg">Professional API integration solutions</p>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <div class="mb-2">
+                                <span class="px-4 py-2 bg-green-500/20 text-green-400 rounded-full text-sm font-semibold">Available</span>
+                            </div>
+                            <div class="text-sm text-gray-400">
+                                Starting at <span class="text-2xl font-bold text-yellow-400">$499</span>/month
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                        Seamless integration of APIs into your existing infrastructure with expert support. 
+                        Our team of specialists will help you integrate, configure, and optimize your API connections.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button class="px-8 py-4 bg-gradient-to-r from-yellow-500 to-amber-500 rounded-xl font-semibold hover:shadow-2xl hover:shadow-yellow-500/50 transform hover:scale-105 transition-all">
+                            Get Started
+                        </button>
+                        <button class="px-8 py-4 bg-white/10 backdrop-blur-lg rounded-xl font-semibold border border-white/20 hover:bg-white/20 transition-all">
+                            Schedule Consultation
+                        </button>
+                        <button class="px-8 py-4 bg-white/10 backdrop-blur-lg rounded-xl font-semibold border border-white/20 hover:bg-white/20 transition-all">
+                            Download Brochure
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main Content -->
+                <div class="lg:col-span-2 space-y-8">
+                    <!-- Overview -->
+                    <div class="service-details-section-card">
+                        <h2 class="text-3xl font-bold mb-6 font-space-grotesk">Service Overview</h2>
+                        <p class="text-gray-300 leading-relaxed mb-4">
+                            Our API Integration Service provides comprehensive solutions for integrating third-party 
+                            APIs into your applications. Whether you're building a new application or enhancing 
+                            an existing one, our expert team will ensure seamless integration.
+                        </p>
+                        <p class="text-gray-300 leading-relaxed">
+                            We handle everything from initial planning and architecture design to implementation, 
+                            testing, and ongoing maintenance. Our goal is to make API integration as smooth and 
+                            efficient as possible for your team.
+                        </p>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="service-details-section-card">
+                        <h2 class="text-3xl font-bold mb-6 font-space-grotesk">Key Features</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="service-feature-item">
+                                <div class="text-3xl mb-3">🎯</div>
+                                <h3 class="text-xl font-semibold mb-2">Custom Integration</h3>
+                                <p class="text-gray-400">Tailored integration solutions designed specifically for your needs</p>
+                            </div>
+                            <div class="service-feature-item">
+                                <div class="text-3xl mb-3">⚡</div>
+                                <h3 class="text-xl font-semibold mb-2">Fast Implementation</h3>
+                                <p class="text-gray-400">Quick turnaround times without compromising quality</p>
+                            </div>
+                            <div class="service-feature-item">
+                                <div class="text-3xl mb-3">🔧</div>
+                                <h3 class="text-xl font-semibold mb-2">Expert Support</h3>
+                                <p class="text-gray-400">Dedicated support team available 24/7</p>
+                            </div>
+                            <div class="service-feature-item">
+                                <div class="text-3xl mb-3">📚</div>
+                                <h3 class="text-xl font-semibold mb-2">Comprehensive Docs</h3>
+                                <p class="text-gray-400">Detailed documentation and code examples</p>
+                            </div>
+                            <div class="service-feature-item">
+                                <div class="text-3xl mb-3">🔄</div>
+                                <h3 class="text-xl font-semibold mb-2">Ongoing Maintenance</h3>
+                                <p class="text-gray-400">Continuous monitoring and updates</p>
+                            </div>
+                            <div class="service-feature-item">
+                                <div class="text-3xl mb-3">✅</div>
+                                <h3 class="text-xl font-semibold mb-2">Quality Assurance</h3>
+                                <p class="text-gray-400">Rigorous testing and quality checks</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Process -->
+                    <div class="service-details-section-card">
+                        <h2 class="text-3xl font-bold mb-6 font-space-grotesk">Our Process</h2>
+                        <div class="space-y-6">
+                            <div class="service-process-item">
+                                <div class="process-number">1</div>
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-semibold mb-2">Discovery & Planning</h3>
+                                    <p class="text-gray-400">We analyze your requirements and create a detailed integration plan</p>
+                                </div>
+                            </div>
+                            <div class="service-process-item">
+                                <div class="process-number">2</div>
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-semibold mb-2">Architecture Design</h3>
+                                    <p class="text-gray-400">Our architects design the optimal integration architecture</p>
+                                </div>
+                            </div>
+                            <div class="service-process-item">
+                                <div class="process-number">3</div>
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-semibold mb-2">Implementation</h3>
+                                    <p class="text-gray-400">Expert developers implement the integration with best practices</p>
+                                </div>
+                            </div>
+                            <div class="service-process-item">
+                                <div class="process-number">4</div>
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-semibold mb-2">Testing & QA</h3>
+                                    <p class="text-gray-400">Comprehensive testing ensures everything works perfectly</p>
+                                </div>
+                            </div>
+                            <div class="service-process-item">
+                                <div class="process-number">5</div>
+                                <div class="flex-1">
+                                    <h3 class="text-xl font-semibold mb-2">Deployment & Support</h3>
+                                    <p class="text-gray-400">Smooth deployment with ongoing support and monitoring</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="space-y-6">
+                    <!-- Pricing -->
+                    <div class="service-details-sidebar-card">
+                        <h3 class="text-xl font-bold mb-4">Pricing Plans</h3>
+                        <div class="space-y-4">
+                            <div class="pricing-tier">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-semibold">Starter</span>
+                                    <span class="text-yellow-400 font-bold">$499/mo</span>
+                                </div>
+                                <p class="text-sm text-gray-400">Perfect for small projects</p>
+                            </div>
+                            <div class="pricing-tier">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-semibold">Professional</span>
+                                    <span class="text-yellow-400 font-bold">$1,299/mo</span>
+                                </div>
+                                <p class="text-sm text-gray-400">For growing businesses</p>
+                            </div>
+                            <div class="pricing-tier">
+                                <div class="flex justify-between items-center mb-2">
+                                    <span class="font-semibold">Enterprise</span>
+                                    <span class="text-yellow-400 font-bold">Custom</span>
+                                </div>
+                                <p class="text-sm text-gray-400">Tailored solutions</p>
+                            </div>
+                        </div>
+                        <button class="w-full mt-6 px-6 py-3 bg-gradient-to-r from-yellow-500 to-amber-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-yellow-500/50 transition-all">
+                            View All Plans
+                        </button>
+                    </div>
+
+                    <!-- What's Included -->
+                    <div class="service-details-sidebar-card">
+                        <h3 class="text-xl font-bold mb-4">What's Included</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-start space-x-3">
+                                <span class="text-yellow-400 mt-1">✓</span>
+                                <span class="text-gray-300">API Integration Setup</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-yellow-400 mt-1">✓</span>
+                                <span class="text-gray-300">Custom Configuration</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-yellow-400 mt-1">✓</span>
+                                <span class="text-gray-300">24/7 Technical Support</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-yellow-400 mt-1">✓</span>
+                                <span class="text-gray-300">Documentation & Training</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-yellow-400 mt-1">✓</span>
+                                <span class="text-gray-300">Performance Monitoring</span>
+                            </li>
+                            <li class="flex items-start space-x-3">
+                                <span class="text-yellow-400 mt-1">✓</span>
+                                <span class="text-gray-300">Regular Updates</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="service-details-sidebar-card">
+                        <h3 class="text-xl font-bold mb-4">Get in Touch</h3>
+                        <p class="text-gray-400 mb-4 text-sm">Have questions? Our team is here to help.</p>
+                        <button class="w-full px-6 py-3 bg-white/10 backdrop-blur-lg rounded-lg border border-white/20 hover:bg-white/20 transition-all font-semibold mb-3">
+                            📞 Schedule Call
+                        </button>
+                        <button class="w-full px-6 py-3 bg-white/10 backdrop-blur-lg rounded-lg border border-white/20 hover:bg-white/20 transition-all font-semibold">
+                            ✉️ Send Email
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-yellow-500/20 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-yellow-500 to-amber-500 rounded-lg"></div>
+                        <span class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-yellow-400 to-amber-400 bg-clip-text text-transparent">APIHub</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Professional API integration services with expert support. Get started with our comprehensive solutions.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📘</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">🐦</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">💼</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📷</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="marketplace.html" class="hover:text-white transition-colors">Marketplace</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Account</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="login.html" class="hover:text-white transition-colors">Login</a></li>
+                        <li><a href="register.html" class="hover:text-white transition-colors">Sign Up</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">My Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Settings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-yellow-500/20 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2024 APIHub. All rights reserved.</p>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Contact Us</a>
+                        <a href="#" class="hover:text-white transition-colors">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

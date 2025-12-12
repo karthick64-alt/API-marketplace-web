@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Marketplace - Browse APIs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-inter bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900 text-white min-h-screen">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 backdrop-blur-xl bg-slate-900/80 border-b border-indigo-500/20">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-lg transform rotate-3d"></div>
+                    <a href="index.html" class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">APIHub</a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="marketplace.html" class="nav-link text-indigo-400">Marketplace</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                    <a href="register.html" class="px-6 py-2 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg hover:scale-105 transition-transform font-semibold">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="marketplace-bg-pattern"></div>
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto">
+                <h1 class="text-6xl md:text-8xl font-bold font-space-grotesk mb-6 marketplace-title">
+                    <span class="block">API</span>
+                    <span class="block bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Marketplace</span>
+                </h1>
+                <p class="text-xl text-gray-300 mb-8">Discover and integrate powerful APIs for your projects</p>
+                <div class="relative max-w-xl mx-auto">
+                    <input type="text" placeholder="Search APIs..." class="w-full px-6 py-4 bg-white/10 backdrop-blur-lg border border-white/20 rounded-xl text-white placeholder-gray-400 focus:outline-none focus:border-indigo-400 transition-all">
+                    <button class="absolute right-2 top-2 px-6 py-2 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-lg hover:scale-105 transition-transform">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="py-8 sticky top-20 z-40 backdrop-blur-xl bg-slate-900/80 border-b border-indigo-500/20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap gap-4 justify-center">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Payment</button>
+                <button class="filter-btn">AI/ML</button>
+                <button class="filter-btn">Social</button>
+                <button class="filter-btn">Data</button>
+                <button class="filter-btn">Communication</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- API Cards Grid -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- API Card 1 -->
+                <div class="api-card-3d">
+                    <div class="api-card-inner">
+                        <div class="api-card-front">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center text-2xl">
+                                    💳
+                                </div>
+                                <span class="px-3 py-1 bg-green-500/20 text-green-400 rounded-full text-sm font-semibold">Popular</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Stripe Payment API</h3>
+                            <p class="text-gray-400 mb-4">Secure payment processing for your applications</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-sm text-gray-500">By Stripe Inc.</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-yellow-400">★</span>
+                                    <span class="text-sm">4.9</span>
+                                </div>
+                            </div>
+                            <a href="api-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- API Card 2 -->
+                <div class="api-card-3d">
+                    <div class="api-card-inner">
+                        <div class="api-card-front">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-xl flex items-center justify-center text-2xl">
+                                    🤖
+                                </div>
+                                <span class="px-3 py-1 bg-purple-500/20 text-purple-400 rounded-full text-sm font-semibold">AI</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">OpenAI GPT API</h3>
+                            <p class="text-gray-400 mb-4">Advanced AI language models for your apps</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-sm text-gray-500">By OpenAI</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-yellow-400">★</span>
+                                    <span class="text-sm">4.8</span>
+                                </div>
+                            </div>
+                            <a href="api-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- API Card 3 -->
+                <div class="api-card-3d">
+                    <div class="api-card-inner">
+                        <div class="api-card-front">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center text-2xl">
+                                    📧
+                                </div>
+                                <span class="px-3 py-1 bg-blue-500/20 text-blue-400 rounded-full text-sm font-semibold">New</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">SendGrid Email API</h3>
+                            <p class="text-gray-400 mb-4">Reliable email delivery service</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-sm text-gray-500">By Twilio</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-yellow-400">★</span>
+                                    <span class="text-sm">4.7</span>
+                                </div>
+                            </div>
+                            <a href="api-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-green-500 to-emerald-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-green-500/50 transition-all">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- API Card 4 -->
+                <div class="api-card-3d">
+                    <div class="api-card-inner">
+                        <div class="api-card-front">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-500 rounded-xl flex items-center justify-center text-2xl">
+                                    🗺️
+                                </div>
+                                <span class="px-3 py-1 bg-orange-500/20 text-orange-400 rounded-full text-sm font-semibold">Maps</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Google Maps API</h3>
+                            <p class="text-gray-400 mb-4">Location services and mapping solutions</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-sm text-gray-500">By Google</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-yellow-400">★</span>
+                                    <span class="text-sm">4.9</span>
+                                </div>
+                            </div>
+                            <a href="api-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-orange-500 to-red-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-orange-500/50 transition-all">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- API Card 5 -->
+                <div class="api-card-3d">
+                    <div class="api-card-inner">
+                        <div class="api-card-front">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-xl flex items-center justify-center text-2xl">
+                                    📊
+                                </div>
+                                <span class="px-3 py-1 bg-cyan-500/20 text-cyan-400 rounded-full text-sm font-semibold">Analytics</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">Analytics Pro API</h3>
+                            <p class="text-gray-400 mb-4">Advanced analytics and data insights</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-sm text-gray-500">By DataCorp</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-yellow-400">★</span>
+                                    <span class="text-sm">4.6</span>
+                                </div>
+                            </div>
+                            <a href="api-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/50 transition-all">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- API Card 6 -->
+                <div class="api-card-3d">
+                    <div class="api-card-inner">
+                        <div class="api-card-front">
+                            <div class="flex items-start justify-between mb-4">
+                                <div class="w-16 h-16 bg-gradient-to-br from-pink-500 to-rose-500 rounded-xl flex items-center justify-center text-2xl">
+                                    🔐
+                                </div>
+                                <span class="px-3 py-1 bg-pink-500/20 text-pink-400 rounded-full text-sm font-semibold">Security</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-2">AuthGuard API</h3>
+                            <p class="text-gray-400 mb-4">Enterprise authentication and authorization</p>
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-sm text-gray-500">By SecureAuth</span>
+                                <div class="flex items-center space-x-1">
+                                    <span class="text-yellow-400">★</span>
+                                    <span class="text-sm">4.8</span>
+                                </div>
+                            </div>
+                            <a href="api-details.html" class="block w-full text-center py-3 bg-gradient-to-r from-pink-500 to-rose-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-pink-500/50 transition-all">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-indigo-500/20 mt-16 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-500 rounded-lg"></div>
+                        <span class="text-2xl font-bold font-space-grotesk bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">APIHub</span>
+                    </div>
+                    <p class="text-gray-400 mb-4 max-w-md">
+                        Discover and integrate powerful APIs for your projects. Browse our curated collection of high-quality APIs.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📘</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">🐦</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">💼</a>
+                        <a href="#" class="w-10 h-10 bg-white/10 backdrop-blur-lg rounded-lg flex items-center justify-center hover:bg-white/20 transition-all">📷</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="marketplace.html" class="hover:text-white transition-colors">Marketplace</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Account</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="login.html" class="hover:text-white transition-colors">Login</a></li>
+                        <li><a href="register.html" class="hover:text-white transition-colors">Sign Up</a></li>
+                        <li><a href="dashboard.html" class="hover:text-white transition-colors">My Dashboard</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Settings</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-indigo-500/20 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2024 APIHub. All rights reserved.</p>
+                    <div class="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+                        <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                        <a href="#" class="hover:text-white transition-colors">Contact Us</a>
+                        <a href="#" class="hover:text-white transition-colors">Support</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
